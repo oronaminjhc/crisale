@@ -91,8 +91,6 @@ const es = {
     },
   },
   marquee: {
-    pause: "Pausar",
-    play: "Continuar",
     label: "Frase en movimiento",
   },
   stitch: {
@@ -246,8 +244,6 @@ const en: typeof es = {
     },
   },
   marquee: {
-    pause: "Pause",
-    play: "Play",
     label: "Moving phrase",
   },
   stitch: {
