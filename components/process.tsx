@@ -9,7 +9,7 @@ const steps = [
   { key: "raw", number: "01", image: "/images/process-raw.jpg", position: "center" },
   { key: "open", number: "02", image: "/images/process-open.jpg", position: "center" },
   { key: "redesign", number: "03", image: "/images/story-make.jpg", position: "18% 55%" },
-  { key: "final", number: "04", image: "/images/product-jacket.jpg", position: "center 40%" },
+  { key: "final", number: "04", image: "/images/product-jacket.jpg", position: "center" },
 ] as const
 
 export function Process() {

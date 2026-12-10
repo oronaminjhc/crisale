@@ -46,14 +46,15 @@ No hay precios, existencias, fechas de entrega ni cifras de impacto. No los agre
 
 ## Imágenes
 
-Las fotografías en `public/images` son referencias editoriales, listas para sustituirse por la campaña y el producto reales. Mantén el nombre del archivo o actualiza la ruta en `lib/products.ts` y en los componentes de historia y proceso.
+Las fotografías de las cuatro piezas en `public/images` son las de la Colección 001. El resto, en campaña, taller y proceso, sigue siendo referencia editorial. Mantén el nombre del archivo o actualiza la ruta en `lib/products.ts`.
 
 Créditos de las referencias:
 
 - Campaña: Matthew Jackson, Pexels
 - Textura de concreto del héroe: generada, marfil cálido
 - Costura, taller y pliegues de denim: Pexels
-- Chaqueta, pila de jeans y perchas: Unsplash
+- Pila de jeans y perchas del proceso: Unsplash
+- Chaqueta, bolso, billetera y tarjetero: fotografías de producto de Crisalé
 
 ## Moneda
 

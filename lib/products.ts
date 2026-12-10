@@ -45,7 +45,7 @@ const products: Product[] = [
     hasSizes: true,
     sizes: ["XS", "S", "M", "L", "XL"],
     image: "/images/product-jacket.jpg",
-    objectPosition: "center 40%",
+    objectPosition: "center",
     aspectClass: "aspect-[4/5]",
     frameClass: "",
     name: {
@@ -53,8 +53,8 @@ const products: Product[] = [
       en: "Denim jacket",
     },
     imageAlt: {
-      es: "Chaqueta de denim, imagen de referencia de la Colección 001.",
-      en: "Denim jacket, reference image for Collection 001.",
+      es: "Chaqueta de denim bicolor, en percha, de la Colección 001.",
+      en: "Two-tone denim jacket on a hanger, Collection 001.",
     },
   },
   {
@@ -66,7 +66,7 @@ const products: Product[] = [
     hasSizes: false,
     sizes: [],
     image: "/images/product-bag.jpg",
-    objectPosition: "center 55%",
+    objectPosition: "center",
     aspectClass: "aspect-[4/5]",
     frameClass: "",
     name: {
@@ -74,8 +74,8 @@ const products: Product[] = [
       en: "Recycled denim bag",
     },
     imageAlt: {
-      es: "Capas de denim azul, imagen de referencia del bolso hasta la fotografía de producto.",
-      en: "Layers of blue denim, reference image for the bag until product photography exists.",
+      es: "Bolso hecho de un jean, con asa de eslabones de denim.",
+      en: "Bag made from a pair of jeans, with a linked denim strap.",
     },
   },
   {
@@ -87,7 +87,7 @@ const products: Product[] = [
     hasSizes: false,
     sizes: [],
     image: "/images/product-wallet.jpg",
-    objectPosition: "center 45%",
+    objectPosition: "center",
     aspectClass: "aspect-[4/5]",
     frameClass: "",
     name: {
@@ -95,8 +95,8 @@ const products: Product[] = [
       en: "Denim wallet",
     },
     imageAlt: {
-      es: "Bolsillos de denim apilados, imagen de referencia de la billetera.",
-      en: "Stacked denim pockets, reference image for the wallet.",
+      es: "Billetera de denim en dos lavados, con la mariposa de Crisalé.",
+      en: "Two-wash denim wallet with the Crisalé butterfly.",
     },
   },
   {
@@ -108,7 +108,7 @@ const products: Product[] = [
     hasSizes: false,
     sizes: [],
     image: "/images/product-card.jpg",
-    objectPosition: "center 40%",
+    objectPosition: "center",
     aspectClass: "aspect-[4/5]",
     frameClass: "",
     name: {
@@ -116,8 +116,8 @@ const products: Product[] = [
       en: "Denim cardholder",
     },
     imageAlt: {
-      es: "Costura de denim claro, imagen de referencia del tarjetero.",
-      en: "Light denim stitching, reference image for the cardholder.",
+      es: "Tarjetero de denim en dos lavados, con tarjetas y la mariposa de Crisalé.",
+      en: "Two-wash denim cardholder with cards and the Crisalé butterfly.",
     },
   },
 ]
