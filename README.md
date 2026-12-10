@@ -50,7 +50,7 @@ Las fotografías de las cuatro piezas en `public/images` son las de la Colecció
 
 Créditos de las referencias:
 
-- Campaña: Matthew Jackson, Pexels
+- Campaña del héroe: fotografía de Crisalé
 - Textura de concreto del héroe: generada, marfil cálido
 - Costura, taller y pliegues de denim: Pexels
 - Pila de jeans y perchas del proceso: Unsplash

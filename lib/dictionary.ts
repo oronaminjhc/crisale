@@ -23,6 +23,7 @@ const es = {
     collection: "Colección 001",
     city: "Bogotá, Colombia",
     cta: "Ver colección",
+    alt: "Campaña de Crisalé: chaqueta bicolor y bolso de denim, con luz de estudio.",
   },
   collection: {
     index: "Colección 001",
@@ -171,6 +172,7 @@ const en: typeof es = {
     collection: "Collection 001",
     city: "Bogotá, Colombia",
     cta: "View collection",
+    alt: "Crisalé campaign: the two-tone jacket and denim bag in studio light.",
   },
   collection: {
     index: "Collection 001",
