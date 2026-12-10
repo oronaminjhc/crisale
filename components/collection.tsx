@@ -25,38 +25,38 @@ export function Collection({
         <p className="max-w-[16rem] text-sm leading-relaxed text-ink/75 md:text-right">{t.collection.lede}</p>
       </div>
 
-      <div className="grid grid-cols-1 gap-y-16 md:grid-cols-2 md:gap-x-8 md:gap-y-20 lg:grid-cols-12">
+      <div className="grid grid-cols-3 items-start gap-x-3 gap-y-8 sm:gap-x-6 lg:gap-x-8">
         {products.map((product) => {
           const canOrder = product.preorderEnabled
           const label = canOrder ? t.collection.preorder : t.collection.interest
 
           return (
-            <article key={product.id} className={`reveal ${product.frameClass}`}>
+            <article key={product.id} className="reveal flex h-full min-w-0 flex-col">
               <Frame
                 src={product.image}
                 alt={product.imageAlt[locale]}
-                sizes="(min-width: 1024px) 46vw, (min-width: 768px) 50vw, 100vw"
+                sizes="(min-width: 1024px) 30vw, 33vw"
                 position={product.objectPosition}
                 zoom
                 className={product.aspectClass}
               />
-              <div className="mt-4 flex flex-col items-start gap-4 sm:flex-row sm:items-end sm:justify-between">
-                <div>
-                  <h3 className="font-serif text-[1.7rem] leading-[0.95] tracking-[-0.02em]">
-                    {product.name[locale]}
-                  </h3>
-                  <p className="mt-2 text-[11px] uppercase tracking-[0.18em] text-ink/70">
-                    {t.collection.status[product.status]}
-                  </p>
+              <div className="mt-3 flex flex-1 flex-col sm:mt-4">
+                <h3 className="font-serif text-[0.95rem] leading-[1.05] tracking-[-0.02em] sm:text-[1.35rem] lg:text-[1.7rem]">
+                  {product.name[locale]}
+                </h3>
+                <p className="mt-2 text-[10px] uppercase tracking-[0.14em] text-ink/70 sm:text-[11px] sm:tracking-[0.18em]">
+                  {t.collection.status[product.status]}
+                </p>
+                <div className="mt-auto pt-4">
+                  <button
+                    type="button"
+                    className="btn-line product-action"
+                    onClick={() => onSelect(product)}
+                    aria-haspopup="dialog"
+                  >
+                    {label}
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  className="btn-line whitespace-nowrap"
-                  onClick={() => onSelect(product)}
-                  aria-haspopup="dialog"
-                >
-                  {label}
-                </button>
               </div>
             </article>
           )

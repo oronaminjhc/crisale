@@ -6,6 +6,7 @@ import { LanguageProvider, useLanguage } from "@/components/language"
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
 import { Collection } from "@/components/collection"
+import { NextCollection } from "@/components/next-collection"
 import { Story } from "@/components/story"
 import { Process } from "@/components/process"
 import { Footer } from "@/components/footer"
@@ -33,6 +34,7 @@ function Storefront({ products }: { products: Product[] }) {
       <main id="contenido">
         <Hero />
         <Collection products={products} onSelect={setSelected} />
+        <NextCollection />
         <Story />
         <Process />
       </main>

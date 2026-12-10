@@ -35,6 +35,14 @@ const es = {
       coming_soon: "Próximamente",
     },
   },
+  next: {
+    index: "Colección 002",
+    number: "002",
+    status: "Próximamente",
+    line1: "Ropa de trabajo",
+    line2: "del SENA.",
+    body: "La siguiente colección parte de uniformes de trabajo del SENA. Otra tela, la misma idea: una prenda que ya existió y todavía no tiene su nueva forma.",
+  },
   story: {
     index: "La marca",
     line1: "Una prenda",
@@ -166,6 +174,14 @@ const en: typeof es = {
       preorder: "Pre-order open",
       coming_soon: "Coming soon",
     },
+  },
+  next: {
+    index: "Collection 002",
+    number: "002",
+    status: "Coming soon",
+    line1: "SENA",
+    line2: "workwear.",
+    body: "The next collection starts from SENA work uniforms. Another cloth, the same idea: a garment that already existed, and does not yet have its new form.",
   },
   story: {
     index: "The house",

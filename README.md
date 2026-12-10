@@ -1,6 +1,6 @@
 # Crisalé
 
-Sitio de la marca de moda circular Crisalé, en Bogotá. La Colección 001 presenta tres piezas de denim —chaqueta, bolso y billetera— con preventa por WhatsApp. No hay cuenta ni pago en línea.
+Sitio de la marca de moda circular Crisalé, en Bogotá. La Colección 001 presenta tres piezas de denim —chaqueta, bolso y billetera— en una sola fila, con preventa por WhatsApp. La Colección 002, a partir de ropa de trabajo del SENA, aparece como próximamente. No hay cuenta ni pago en línea.
 
 El idioma inicial es español de Colombia. Un control con el ícono de globo, en la navegación, alterna entre español e inglés.
 

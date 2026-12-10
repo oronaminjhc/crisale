@@ -45,9 +45,9 @@ const products: Product[] = [
     hasSizes: true,
     sizes: ["XS", "S", "M", "L", "XL"],
     image: "/images/product-jacket.jpg",
-    objectPosition: "center",
-    aspectClass: "aspect-[5/4]",
-    frameClass: "md:col-span-2 lg:col-span-7",
+    objectPosition: "center 40%",
+    aspectClass: "aspect-[4/5]",
+    frameClass: "",
     name: {
       es: "Chaqueta de denim",
       en: "Denim jacket",
@@ -68,7 +68,7 @@ const products: Product[] = [
     image: "/images/product-bag.jpg",
     objectPosition: "center 55%",
     aspectClass: "aspect-[4/5]",
-    frameClass: "lg:col-span-4 lg:col-start-9 lg:mt-[14vh]",
+    frameClass: "",
     name: {
       es: "Bolso de denim reciclado",
       en: "Recycled denim bag",
@@ -88,8 +88,8 @@ const products: Product[] = [
     sizes: [],
     image: "/images/product-wallet.jpg",
     objectPosition: "center 45%",
-    aspectClass: "aspect-square",
-    frameClass: "lg:col-span-5 lg:col-start-2 lg:mt-16",
+    aspectClass: "aspect-[4/5]",
+    frameClass: "",
     name: {
       es: "Billetera de denim",
       en: "Denim wallet",
