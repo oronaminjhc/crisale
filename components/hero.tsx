@@ -1,6 +1,6 @@
 "use client"
 
-import { CropMarks, Frame } from "@/components/editorial"
+import { Frame } from "@/components/editorial"
 import { useLanguage } from "@/components/language"
 
 export function Hero() {
@@ -9,74 +9,35 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="lg:grid lg:h-[calc(100svh-4.5rem)] lg:min-h-[680px] lg:grid-cols-12"
+      className="lg:grid lg:min-h-[calc(100svh-4.5rem)] lg:grid-cols-12"
     >
-      <div className="relative hidden min-h-0 lg:col-span-5 lg:block">
-        <div className="absolute inset-0">
-          <Frame
-            src="/images/hero-concrete.jpg"
-            alt=""
-            sizes="42vw"
-            position="center"
-            priority
-            settle
-            className="h-full w-full"
-          />
-        </div>
-        <div className="pointer-events-none absolute inset-0 bg-ivory/20" />
-        <div className="absolute inset-0 z-10 flex flex-col justify-between p-8 text-ink xl:p-11">
-          <div className="max-w-[17rem]">
-            <p className="text-[11px] uppercase tracking-[0.22em]">{t.hero.index}</p>
-            <p className="hero-copy mt-5 text-[13px] leading-[1.55]">{t.hero.manifesto}</p>
-          </div>
-          <h1 className="font-serif text-[clamp(2.9rem,3.55vw,4.9rem)] leading-[0.86] tracking-[-0.045em]">
-            <span className="block">{t.hero.line1}</span>
-            <span className="block">{t.hero.line2}</span>
-            <span className="block italic">{t.hero.line3}</span>
-          </h1>
-        </div>
+      <div className="relative h-[82svh] min-h-[560px] lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:h-auto lg:min-h-full">
+        <Frame
+          src="/images/hero-campaign.jpg"
+          alt={t.story.statementAlt}
+          sizes="(min-width: 1024px) 58vw, 100vw"
+          position="center top"
+          priority
+          settle
+          className="h-full w-full lg:absolute lg:inset-0"
+        />
       </div>
 
-      <div className="relative h-[calc(100svh-4.5rem)] min-h-[560px] lg:col-span-7 lg:h-full lg:min-h-0">
-        <div className="absolute inset-0">
-          <Frame
-            src="/images/hero-campaign.jpg"
-            alt={t.story.statementAlt}
-            sizes="(min-width: 1024px) 58vw, 100vw"
-            position="center top"
-            priority
-            settle
-            className="h-full w-full"
-          />
-        </div>
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-ink/70 via-ink/25 to-transparent lg:h-2/5 lg:from-ink/55" />
-        <CropMarks />
-        <div className="absolute inset-x-0 bottom-0 z-10 hidden items-end justify-between gap-6 p-8 text-ivory lg:flex xl:p-10">
-          <div>
-            <p className="text-[11px] uppercase tracking-[0.2em]">{t.hero.collection}</p>
-            <p className="mt-2 text-[11px] uppercase tracking-[0.2em]">{t.hero.city}</p>
-          </div>
-          <a href="#coleccion" className="link-underline pb-0.5 text-[11px] uppercase tracking-[0.18em]">
-            {t.hero.cta}
-          </a>
-        </div>
-        <div className="absolute inset-x-0 bottom-0 z-10 p-5 pb-7 text-ivory md:p-8 lg:hidden">
-          <p className="text-[11px] uppercase tracking-[0.22em]">{t.hero.index}</p>
-          <h1 className="mt-4 font-serif text-[clamp(2.75rem,12vw,5rem)] leading-[0.86] tracking-[-0.035em]">
-            <span className="block">{t.hero.line1}</span>
-            <span className="block">{t.hero.line2}</span>
-            <span className="block italic">{t.hero.line3}</span>
-          </h1>
-          <div className="mt-6 flex items-end justify-between gap-4">
-            <p className="text-[11px] uppercase leading-relaxed tracking-[0.16em]">
-              {t.hero.collection}
-              <span className="mt-1 block">{t.hero.city}</span>
-            </p>
-            <a href="#coleccion" className="link-underline pb-0.5 text-[11px] uppercase tracking-[0.16em]">
-              {t.hero.cta}
-            </a>
-          </div>
-        </div>
+      <div className="flex flex-col justify-end px-5 py-14 md:px-8 lg:col-span-5 lg:col-start-1 lg:row-start-1 lg:px-[4.5vw] lg:py-16 xl:py-20">
+        <p className="text-[11px] uppercase tracking-[0.22em] text-denim">{t.hero.index}</p>
+        <h1 className="mt-6 font-serif text-[clamp(3.5rem,5.1vw,6.15rem)] leading-[0.84] tracking-[-0.045em]">
+          <span className="block">{t.hero.line1}</span>
+          <span className="block">{t.hero.line2}</span>
+          <span className="block italic">{t.hero.line3}</span>
+        </h1>
+        <p className="mt-8 max-w-[18rem] text-[15px] leading-[1.7] text-ink/80">{t.hero.manifesto}</p>
+        <a href="#coleccion" className="text-action mt-8">
+          {t.hero.cta}
+        </a>
+        <p className="mt-14 text-[11px] uppercase tracking-[0.18em] text-ink/60 lg:mt-20">
+          {t.hero.collection}
+          <span className="mt-1 block">{t.hero.city}</span>
+        </p>
       </div>
     </section>
   )

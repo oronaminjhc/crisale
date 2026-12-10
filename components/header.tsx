@@ -41,7 +41,7 @@ export function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-40 border-b border-ink/10 bg-ivory">
+    <header className="sticky top-0 z-40 bg-ivory">
       <div className="relative flex h-[4.5rem] items-center justify-between px-5 md:px-8 lg:px-10">
         <button
           type="button"

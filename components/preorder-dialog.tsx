@@ -129,7 +129,7 @@ function OrderForm({
           {product.hasSizes ? (
             <fieldset className="mt-8">
               <legend className="text-[11px] uppercase tracking-[0.18em]">{t.modal.size}</legend>
-              <div className="mt-3 grid grid-cols-5 gap-2">
+              <div className="mt-4 flex flex-wrap gap-x-5 gap-y-3">
                 {product.sizes.map((option) => {
                   const selected = size === option
                   return (
@@ -141,8 +141,8 @@ function OrderForm({
                         setSize(option)
                         setError(false)
                       }}
-                      className={`h-11 border text-[12px] tracking-[0.08em] ${
-                        selected ? "border-ink bg-ink text-ivory" : "border-ink/25 bg-transparent"
+                      className={`pb-1 text-[13px] tracking-[0.14em] ${
+                        selected ? "border-b border-ink text-ink" : "text-ink/40"
                       }`}
                     >
                       {option}
@@ -160,22 +160,22 @@ function OrderForm({
 
           <div className="mt-8">
             <p className="text-[11px] uppercase tracking-[0.18em]">{t.modal.quantity}</p>
-            <div className="mt-3 flex h-11 w-36 items-center border border-ink/25">
+            <div className="mt-4 flex items-center gap-6 text-sm">
               <button
                 type="button"
-                className="h-full w-11 disabled:opacity-30"
+                className="text-lg leading-none disabled:opacity-30"
                 aria-label={t.modal.decrease}
                 disabled={quantity <= MIN_QTY}
                 onClick={() => setQuantity((value) => Math.max(MIN_QTY, value - 1))}
               >
                 −
               </button>
-              <span className="flex-1 text-center text-sm tabular-nums" aria-live="polite">
+              <span className="min-w-4 text-center tabular-nums" aria-live="polite">
                 {quantity}
               </span>
               <button
                 type="button"
-                className="h-full w-11 disabled:opacity-30"
+                className="text-lg leading-none disabled:opacity-30"
                 aria-label={t.modal.increase}
                 disabled={quantity >= MAX_QTY}
                 onClick={() => setQuantity((value) => Math.min(MAX_QTY, value + 1))}
@@ -185,7 +185,7 @@ function OrderForm({
             </div>
           </div>
 
-          <div className="mt-8 border-t border-ink/10 pt-5">
+          <div className="mt-10">
             <p className="text-[11px] uppercase tracking-[0.18em]">{t.modal.message}</p>
             <p className="mt-3 whitespace-pre-line text-[13px] leading-relaxed text-ink/80">{message}</p>
           </div>

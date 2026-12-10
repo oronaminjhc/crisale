@@ -12,56 +12,91 @@ export function Collection({
   onSelect: (product: Product) => void
 }) {
   const { locale, t } = useLanguage()
+  const [lead, ...rest] = products
 
   return (
-    <section id="coleccion" className="scroll-mt-20 px-5 py-20 md:px-8 md:py-28 lg:px-[4vw] lg:py-32">
-      <div className="mb-14 flex flex-col gap-5 md:mb-20 md:flex-row md:items-end md:justify-between lg:mb-24">
-        <div>
-          <p className="text-[11px] uppercase tracking-[0.22em] text-denim">{t.collection.index}</p>
-          <h2 className="mt-3 font-serif text-[clamp(2.4rem,4vw,3.75rem)] leading-none tracking-[-0.03em]">
+    <section id="coleccion" className="scroll-mt-20 px-5 py-24 md:px-8 md:py-32 lg:px-[4.5vw] lg:py-40">
+      <div className="lg:grid lg:grid-cols-12 lg:items-end">
+        <div className="lg:col-span-7">
+          <p className="font-serif text-xl italic text-denim">{t.collection.index}</p>
+          <h2 className="mt-4 max-w-[8ch] font-serif text-[clamp(3.6rem,7vw,7.4rem)] leading-[0.84] tracking-[-0.05em]">
             {t.collection.title}
           </h2>
         </div>
-        <p className="max-w-[16rem] text-sm leading-relaxed text-ink/75 md:text-right">{t.collection.lede}</p>
+        <p className="mt-6 max-w-[14rem] font-serif text-[1.65rem] italic leading-[1.15] text-denim lg:col-span-4 lg:col-start-9 lg:mt-0">
+          {t.collection.lede}
+        </p>
       </div>
 
-      <div className="grid grid-cols-3 items-start gap-x-3 gap-y-8 sm:gap-x-6 lg:gap-x-8">
-        {products.map((product) => {
-          const canOrder = product.preorderEnabled
-          const label = canOrder ? t.collection.preorder : t.collection.interest
-
-          return (
-            <article key={product.id} className="reveal flex h-full min-w-0 flex-col">
-              <Frame
-                src={product.image}
-                alt={product.imageAlt[locale]}
-                sizes="(min-width: 1024px) 30vw, 33vw"
-                position={product.objectPosition}
-                zoom
-                className={product.aspectClass}
+      {lead ? (
+        <div className="mt-16 grid grid-cols-12 items-start gap-x-4 gap-y-16 lg:mt-28 lg:gap-x-10">
+          <ProductPiece
+            product={lead}
+            locale={locale}
+            onSelect={onSelect}
+            frameClass="aspect-[3/4] lg:aspect-[4/5]"
+            nameClass="text-[clamp(1.8rem,2.4vw,2.6rem)]"
+            className="col-span-12 lg:col-span-7"
+          />
+          <div className="col-span-12 grid grid-cols-12 items-start gap-x-4 gap-y-16 lg:col-span-4 lg:col-start-9 lg:mt-36 lg:grid-cols-1 lg:gap-y-24">
+            {rest.map((product, index) => (
+              <ProductPiece
+                key={product.id}
+                product={product}
+                locale={locale}
+                onSelect={onSelect}
+                frameClass="aspect-[4/5]"
+                nameClass="text-[clamp(1.35rem,1.6vw,1.85rem)]"
+                className={index === 0 ? "col-span-7 lg:col-span-1" : "col-span-5 col-start-8 mt-10 lg:col-span-1 lg:mt-0"}
               />
-              <div className="mt-3 flex flex-1 flex-col sm:mt-4">
-                <h3 className="font-serif text-[0.95rem] leading-[1.05] tracking-[-0.02em] sm:text-[1.35rem] lg:text-[1.7rem]">
-                  {product.name[locale]}
-                </h3>
-                <p className="mt-2 text-[10px] uppercase tracking-[0.14em] text-ink/70 sm:text-[11px] sm:tracking-[0.18em]">
-                  {t.collection.status[product.status]}
-                </p>
-                <div className="mt-auto pt-4">
-                  <button
-                    type="button"
-                    className="btn-line product-action"
-                    onClick={() => onSelect(product)}
-                    aria-haspopup="dialog"
-                  >
-                    {label}
-                  </button>
-                </div>
-              </div>
-            </article>
-          )
-        })}
-      </div>
+            ))}
+          </div>
+        </div>
+      ) : null}
     </section>
+  )
+}
+
+function ProductPiece({
+  product,
+  locale,
+  onSelect,
+  frameClass,
+  nameClass,
+  className,
+}: {
+  product: Product
+  locale: "es" | "en"
+  onSelect: (product: Product) => void
+  frameClass: string
+  nameClass: string
+  className: string
+}) {
+  const { t } = useLanguage()
+  const canOrder = product.preorderEnabled
+
+  return (
+    <article className={`reveal min-w-0 ${className}`}>
+      <Frame
+        src={product.image}
+        alt={product.imageAlt[locale]}
+        sizes="(min-width: 1024px) 50vw, 80vw"
+        position={product.objectPosition}
+        zoom
+        className={frameClass}
+      />
+      <h3 className={`mt-5 font-serif leading-[1.02] tracking-[-0.03em] ${nameClass}`}>
+        {product.name[locale]}
+      </h3>
+      <p className="mt-2 text-[13px] text-ink/65">{t.collection.status[product.status]}</p>
+      <button
+        type="button"
+        className="text-action mt-4"
+        onClick={() => onSelect(product)}
+        aria-haspopup="dialog"
+      >
+        {canOrder ? t.collection.preorder : t.collection.interest}
+      </button>
+    </article>
   )
 }

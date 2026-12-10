@@ -142,20 +142,26 @@ body {
   color: var(--ivory);
 }
 
-.product-action {
+.text-action {
+  display: inline-block;
+  width: fit-content;
   max-width: 100%;
-  white-space: normal;
-  text-align: center;
-  line-height: 1.25;
+  padding-bottom: 0.15rem;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  line-height: 1.35;
+  text-align: left;
+  text-transform: uppercase;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 1px;
 }
 
-@media (max-width: 639px) {
-  .product-action {
-    width: 100%;
-    padding: 0.7rem 0.3rem;
-    font-size: 10px;
-    letter-spacing: 0.06em;
-  }
+.text-action:hover,
+.text-action:focus-visible {
+  color: var(--denim);
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
@@ -244,7 +250,8 @@ body {
   .nav-link,
   .link-underline,
   .btn-line,
-  .btn-solid {
+  .btn-solid,
+  .text-action {
     transition: none;
   }
 }
