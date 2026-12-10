@@ -20,14 +20,19 @@ npm start
 
 ## Contacto
 
-Instagram y WhatsApp salen de variables de entorno, no de datos inventados. Copia `.env.example` a `.env.local` y completa los valores reales:
+Instagram y WhatsApp son botones con emoji (cámara y conversación) en la navegación, el menú, el pie y la esquina inferior. Abren las cuentas oficiales:
+
+- Instagram: https://www.instagram.com/crisale_official/
+- WhatsApp: https://wa.me/573107732464
+
+Esas direcciones viven en `lib/config.ts`. Una variable de entorno las reemplaza si hace falta otra cuenta:
 
 ```bash
-NEXT_PUBLIC_WHATSAPP_NUMBER=
-NEXT_PUBLIC_INSTAGRAM_URL=
+NEXT_PUBLIC_WHATSAPP_NUMBER=573107732464
+NEXT_PUBLIC_INSTAGRAM_URL=https://www.instagram.com/crisale_official/
 ```
 
-`NEXT_PUBLIC_WHATSAPP_NUMBER` es el indicativo de país más el número, solo dígitos. Si queda vacío, WhatsApp abre el mensaje para que la persona elija el chat. Si Instagram queda vacío, el nombre se muestra y no apunta a un perfil falso.
+`NEXT_PUBLIC_WHATSAPP_NUMBER` es el indicativo de país más el número, solo dígitos. El mensaje de preventa se adjunta a ese chat.
 
 En Vercel, las mismas variables se definen en la configuración del proyecto.
 

@@ -71,7 +71,7 @@ const es = {
       final: {
         title: "Pieza final",
         body: "Una prenda terminada, lista para otra etapa. Misma fibra, distinta presencia.",
-        alt: "Chaqueta de denim terminada, colgada sobre fondo oscuro.",
+        alt: "Detalle de la chaqueta de denim de la Colección 001.",
       },
     },
   },
@@ -203,7 +203,7 @@ const en: typeof es = {
       final: {
         title: "Final piece",
         body: "A finished garment, ready for another stage. Same fiber, a different presence.",
-        alt: "A finished denim jacket hanging against a dark ground.",
+        alt: "Detail of the Collection 001 denim jacket.",
       },
     },
   },

@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react"
 import { siteConfig } from "@/lib/config"
 import { LanguageToggle, useLanguage } from "@/components/language"
+import { Logo } from "@/components/logo"
+import { SocialLinks } from "@/components/social-links"
 
 const links = [
   { href: "#coleccion", key: "collection" },
@@ -59,16 +61,14 @@ export function Header() {
           ))}
         </nav>
 
-        <a
-          href="#inicio"
-          className="absolute left-1/2 -translate-x-1/2 font-serif text-[1.7rem] italic leading-none tracking-[-0.03em] md:text-[1.85rem]"
-        >
-          {siteConfig.name}
+        <a href="#inicio" className="absolute left-1/2 z-10 -translate-x-1/2">
+          <Logo priority className="h-9 w-auto sm:h-11 lg:h-14" />
         </a>
 
-        <div className="flex items-center gap-6">
-          <nav aria-label={t.nav.preorder} className="hidden items-center gap-7 lg:flex">
-            <InstagramLink label={t.nav.instagram} />
+        <div className="flex items-center gap-1 sm:gap-3 lg:gap-6">
+          <SocialLinks className="hidden sm:flex lg:hidden" />
+          <nav aria-label={t.nav.preorder} className="hidden items-center gap-5 lg:flex">
+            <SocialLinks />
             {rightLinks.map((link) => (
               <a key={link.key} href={link.href} className="nav-link">
                 {t.nav[link.key]}
@@ -81,7 +81,7 @@ export function Header() {
 
       {open ? (
         <div id="site-menu" className="menu-in fixed inset-0 z-50 bg-ivory lg:hidden">
-          <div className="flex h-[4.5rem] items-center justify-between px-5">
+          <div className="relative flex h-[4.5rem] items-center justify-between px-5">
             <button
               type="button"
               className="text-[11px] uppercase tracking-[0.18em]"
@@ -89,9 +89,9 @@ export function Header() {
             >
               {t.nav.close}
             </button>
-            <span className="font-serif text-[1.7rem] italic leading-none tracking-[-0.03em]">
-              {siteConfig.name}
-            </span>
+            <a href="#inicio" onClick={close} className="absolute left-1/2 -translate-x-1/2">
+              <Logo className="h-9 w-auto" />
+            </a>
             <LanguageToggle />
           </div>
           <nav className="flex flex-col px-5 pt-12" aria-label={t.nav.menu}>
@@ -104,7 +104,7 @@ export function Header() {
             <a href="#coleccion" className="menu-link" onClick={close}>
               {t.nav.preorder}
             </a>
-            <InstagramLink label={t.nav.instagram} className="menu-link" onNavigate={close} />
+            <SocialLinks className="mt-10" buttonClassName="emoji-btn text-[1.65rem]" />
           </nav>
           <p className="absolute bottom-8 left-5 text-[11px] uppercase tracking-[0.2em] text-ink/70">
             {siteConfig.location}
@@ -115,35 +115,3 @@ export function Header() {
   )
 }
 
-function InstagramLink({
-  label,
-  className = "nav-link",
-  onNavigate,
-}: {
-  label: string
-  className?: string
-  onNavigate?: () => void
-}) {
-  const { t } = useLanguage()
-
-  if (!siteConfig.instagramUrl) {
-    return (
-      <span className={className} aria-disabled="true">
-        {label}
-        <span className="sr-only">. {t.soon}</span>
-      </span>
-    )
-  }
-
-  return (
-    <a
-      href={siteConfig.instagramUrl}
-      className={className}
-      target="_blank"
-      rel="noopener noreferrer"
-      onClick={onNavigate}
-    >
-      {label}
-    </a>
-  )
-}
