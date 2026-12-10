@@ -51,7 +51,8 @@ Las fotografías en `public/images` son referencias editoriales, listas para sus
 Créditos de las referencias:
 
 - Campaña: Matthew Jackson, Pexels
-- Textura, costura, taller y pliegues de denim: Pexels
+- Textura de concreto del héroe: generada, marfil cálido
+- Costura, taller y pliegues de denim: Pexels
 - Chaqueta, pila de jeans y perchas: Unsplash
 
 ## Moneda

@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --ivory: #f4f1e9;
-  --ink: #20211f;
-  --denim: #243e58;
-  --forest: #284d3a;
-  --washed: #a2acba;
+  --ivory: #f2efe8;
+  --ink: #101d2f;
+  --denim: #18354e;
+  --accent: #bd623b;
+  --washed: #8192a3;
   --background: var(--ivory);
   --foreground: var(--ink);
 }
@@ -14,7 +14,7 @@
   --color-ivory: var(--ivory);
   --color-ink: var(--ink);
   --color-denim: var(--denim);
-  --color-forest: var(--forest);
+  --color-accent: var(--accent);
   --color-washed: var(--washed);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -36,7 +36,7 @@ body {
 }
 
 ::selection {
-  background: var(--forest);
+  background: var(--ink);
   color: var(--ivory);
 }
 
@@ -50,7 +50,7 @@ body {
 }
 
 .hero-copy {
-  text-shadow: 0 1px 14px rgba(32, 33, 31, 0.65);
+  text-shadow: 0 1px 0 rgba(242, 239, 232, 0.45);
 }
 
 .skip-link {
@@ -131,8 +131,8 @@ body {
 
 .btn-line:hover,
 .btn-solid:hover {
-  background: var(--forest);
-  border-color: var(--forest);
+  background: var(--denim);
+  border-color: var(--denim);
   color: var(--ivory);
 }
 

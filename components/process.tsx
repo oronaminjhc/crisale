@@ -41,7 +41,7 @@ export function Process() {
           const copy = t.process.steps[step.key]
           return (
             <article key={step.key} className="reveal">
-              <p className="font-serif text-5xl italic leading-none text-forest">{step.number}</p>
+              <p className="font-serif text-5xl italic leading-none text-denim">{step.number}</p>
               <Frame
                 src={step.image}
                 alt={copy.alt}

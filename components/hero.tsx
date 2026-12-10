@@ -14,7 +14,7 @@ export function Hero() {
       <div className="relative hidden min-h-0 lg:col-span-5 lg:block">
         <div className="absolute inset-0">
           <Frame
-            src="/images/hero-texture.jpg"
+            src="/images/hero-concrete.jpg"
             alt=""
             sizes="42vw"
             position="center"
@@ -23,13 +23,13 @@ export function Hero() {
             className="h-full w-full"
           />
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-ink/55" />
-        <div className="absolute inset-0 z-10 flex flex-col justify-between p-8 text-ivory xl:p-11">
+        <div className="pointer-events-none absolute inset-0 bg-ivory/20" />
+        <div className="absolute inset-0 z-10 flex flex-col justify-between p-8 text-ink xl:p-11">
           <div className="max-w-[17rem]">
             <p className="text-[11px] uppercase tracking-[0.22em]">{t.hero.index}</p>
             <p className="hero-copy mt-5 text-[13px] leading-[1.55]">{t.hero.manifesto}</p>
           </div>
-          <h1 className="font-serif text-[clamp(2.9rem,3.55vw,4.9rem)] leading-[0.86] tracking-[-0.035em]">
+          <h1 className="font-serif text-[clamp(2.9rem,3.55vw,4.9rem)] leading-[0.86] tracking-[-0.045em]">
             <span className="block">{t.hero.line1}</span>
             <span className="block">{t.hero.line2}</span>
             <span className="block italic">{t.hero.line3}</span>

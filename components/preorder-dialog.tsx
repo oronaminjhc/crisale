@@ -151,7 +151,7 @@ function OrderForm({
                 })}
               </div>
               {error ? (
-                <p className="mt-3 text-sm text-forest" role="alert">
+                <p className="mt-3 text-sm text-denim" role="alert">
                   {t.modal.chooseSize}
                 </p>
               ) : null}
