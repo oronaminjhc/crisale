@@ -1,6 +1,6 @@
 "use client"
 
-import Image from "next/image"
+import { Frame } from "@/components/editorial"
 import { useLanguage } from "@/components/language"
 
 const pieces = [
@@ -37,15 +37,13 @@ export function NextCollection() {
         <div className="grid gap-12 sm:grid-cols-2 sm:gap-8 lg:col-span-7">
           {pieces.map((piece) => (
             <figure key={piece.src}>
-              <div className="relative aspect-[4/5] bg-ivory">
-                <Image
-                  src={piece.src}
-                  alt={t.next[piece.alt]}
-                  fill
-                  sizes="(min-width: 1024px) 30vw, (min-width: 640px) 46vw, 100vw"
-                  className="object-cover"
-                />
-              </div>
+              <Frame
+                src={piece.src}
+                alt={t.next[piece.alt]}
+                sizes="(min-width: 1024px) 30vw, (min-width: 640px) 46vw, 100vw"
+                zoom
+                className="aspect-[4/5]"
+              />
               <figcaption className="mt-4">
                 <h3 className="font-serif text-[clamp(1.7rem,2vw,2.2rem)] leading-none tracking-[-0.03em]">
                   {t.next[piece.name]}

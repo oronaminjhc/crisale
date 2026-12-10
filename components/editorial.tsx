@@ -24,17 +24,18 @@ export function Frame({
   photo = false,
 }: FrameProps) {
   return (
-    <div className={`relative overflow-hidden bg-washed/35 ${zoom ? "zoom-media" : ""} ${className}`}>
-      <Image
-        src={src}
-        alt={alt}
-        fill
-        sizes={sizes}
-        priority={priority}
-        data-photo={photo ? "" : undefined}
-        className={`object-cover ${photo ? "!w-[112%] max-w-none" : ""} ${settle ? "hero-settle" : ""}`}
-        style={{ objectPosition: position }}
-      />
+    <div className={`relative overflow-hidden bg-ivory ${zoom ? "zoom-media" : ""} ${className}`}>
+      <div data-photo={photo ? "" : undefined} className={photo ? "absolute -inset-[8%]" : "absolute inset-0"}>
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          sizes={sizes}
+          priority={priority}
+          className={`object-cover ${settle ? "hero-settle" : ""}`}
+          style={{ objectPosition: position }}
+        />
+      </div>
     </div>
   )
 }

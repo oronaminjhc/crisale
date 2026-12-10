@@ -54,9 +54,9 @@ export function Collection({
       root.querySelectorAll<HTMLElement>("[data-photo]").forEach((photo) => {
         gsap.fromTo(
           photo,
-          { xPercent: 5 },
+          { xPercent: 3 },
           {
-            xPercent: -5,
+            xPercent: -3,
             ease: "none",
             scrollTrigger: {
               trigger: photo.parentElement,
@@ -206,7 +206,7 @@ function ProductCard({
         position={product.objectPosition}
         zoom
         photo={parallax}
-        className="aspect-[3/4]"
+        className="aspect-[4/5]"
       />
       <p className="mt-4 font-serif text-lg italic text-denim">{String(index + 1).padStart(2, "0")}</p>
       <h3 className="mt-1 font-serif text-[clamp(1.6rem,2vw,2.2rem)] leading-none tracking-[-0.03em]">
