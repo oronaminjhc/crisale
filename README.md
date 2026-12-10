@@ -23,7 +23,7 @@ npm start
 Instagram y WhatsApp aparecen como texto en la navegación, el menú y el pie. Abren las cuentas oficiales:
 
 - Instagram: https://www.instagram.com/crisale_official/
-- WhatsApp: https://wa.me/573107732464
+- WhatsApp: http://wa.me/573107732464
 
 Esas direcciones viven en `lib/config.ts`. Una variable de entorno las reemplaza si hace falta otra cuenta:
 
