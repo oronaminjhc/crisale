@@ -26,7 +26,7 @@ const es = {
   },
   collection: {
     index: "Colección 001",
-    title: "Tres piezas.",
+    title: "Cuatro piezas.",
     lede: "El mismo denim, otra forma.",
     preorder: "Preordenar",
     interest: "Me interesa",
@@ -74,7 +74,7 @@ const es = {
       redesign: {
         title: "Rediseño",
         body: "Un patrón nuevo sobre una tela conocida. La forma cambia. El material sigue siendo el mismo.",
-        alt: "Primer plano de costura en denim claro, con hilo contrastado.",
+        alt: "Manos guiando denim bajo la aguja, durante el rediseño.",
       },
       final: {
         title: "Pieza final",
@@ -82,6 +82,14 @@ const es = {
         alt: "Detalle de la chaqueta de denim de la Colección 001.",
       },
     },
+  },
+  marquee: {
+    pause: "Pausar",
+    play: "Continuar",
+    label: "Frase en movimiento",
+  },
+  stitch: {
+    message: "Una nueva historia.",
   },
   footer: {
     rights: "Crisalé, Bogotá",
@@ -166,7 +174,7 @@ const en: typeof es = {
   },
   collection: {
     index: "Collection 001",
-    title: "Three pieces.",
+    title: "Four pieces.",
     lede: "The same denim, another form.",
     preorder: "Pre-order",
     interest: "Register interest",
@@ -214,7 +222,7 @@ const en: typeof es = {
       redesign: {
         title: "Redesign",
         body: "A new pattern on a known cloth. The form changes. The material does not.",
-        alt: "Close view of contrast stitching on light denim.",
+        alt: "Hands guiding denim under the needle while the piece is redesigned.",
       },
       final: {
         title: "Final piece",
@@ -222,6 +230,14 @@ const en: typeof es = {
         alt: "Detail of the Collection 001 denim jacket.",
       },
     },
+  },
+  marquee: {
+    pause: "Pause",
+    play: "Play",
+    label: "Moving phrase",
+  },
+  stitch: {
+    message: "A new story.",
   },
   footer: {
     rights: "Crisalé, Bogotá",

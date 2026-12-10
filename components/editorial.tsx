@@ -9,6 +9,7 @@ type FrameProps = {
   priority?: boolean
   zoom?: boolean
   settle?: boolean
+  photo?: boolean
 }
 
 export function Frame({
@@ -20,6 +21,7 @@ export function Frame({
   priority = false,
   zoom = false,
   settle = false,
+  photo = false,
 }: FrameProps) {
   return (
     <div className={`relative overflow-hidden bg-washed/35 ${zoom ? "zoom-media" : ""} ${className}`}>
@@ -29,7 +31,8 @@ export function Frame({
         fill
         sizes={sizes}
         priority={priority}
-        className={`object-cover ${settle ? "hero-settle" : ""}`}
+        data-photo={photo ? "" : undefined}
+        className={`object-cover ${photo ? "!w-[112%] max-w-none" : ""} ${settle ? "hero-settle" : ""}`}
         style={{ objectPosition: position }}
       />
     </div>

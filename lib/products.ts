@@ -99,6 +99,27 @@ const products: Product[] = [
       en: "Stacked denim pockets, reference image for the wallet.",
     },
   },
+  {
+    id: "tarjetero-denim",
+    slug: "tarjetero-de-denim",
+    collection: "001",
+    status: "coming_soon",
+    preorderEnabled: false,
+    hasSizes: false,
+    sizes: [],
+    image: "/images/product-card.jpg",
+    objectPosition: "center 40%",
+    aspectClass: "aspect-[4/5]",
+    frameClass: "",
+    name: {
+      es: "Tarjetero de denim",
+      en: "Denim cardholder",
+    },
+    imageAlt: {
+      es: "Costura de denim claro, imagen de referencia del tarjetero.",
+      en: "Light denim stitching, reference image for the cardholder.",
+    },
+  },
 ]
 
 export function getProducts(): Product[] {

@@ -5,8 +5,9 @@ import type { Product } from "@/lib/products"
 import { LanguageProvider, useLanguage } from "@/components/language"
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
+import { Marquee } from "@/components/marquee"
 import { Collection } from "@/components/collection"
-import { NextCollection } from "@/components/next-collection"
+import { Curtain } from "@/components/curtain"
 import { Story } from "@/components/story"
 import { Process } from "@/components/process"
 import { Footer } from "@/components/footer"
@@ -33,8 +34,9 @@ function Storefront({ products }: { products: Product[] }) {
       <Header />
       <main id="contenido">
         <Hero />
+        <Marquee />
         <Collection products={products} onSelect={setSelected} />
-        <NextCollection />
+        <Curtain />
         <Story />
         <Process />
       </main>
