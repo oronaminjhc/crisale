@@ -38,11 +38,17 @@ const es = {
   },
   next: {
     index: "Colección 002",
-    number: "002",
-    status: "Próximamente",
-    line1: "Ropa de trabajo",
-    line2: "del SENA.",
-    body: "La siguiente colección parte de uniformes de trabajo del SENA. Otra tela, la misma idea: una prenda que ya existió y todavía no tiene su nueva forma.",
+    name: "Reimagined Workwear",
+    status: "Próximamente — en desarrollo",
+    headline: "Del trabajo a otra vida.",
+    body: "Estamos explorando la transformación de uniformes de trabajo y prendas de protección en nuevas piezas de moda y accesorios. La propuesta se encuentra en fase de discusión y diseño.",
+    caption: "Imagen conceptual. Diseño sujeto a cambios.",
+    trousers: "Pantalón utilitario",
+    bag: "Bolso utilitario",
+    trousersAlt:
+      "Pantalón utilitario de patchwork en índigo y gris, colgado en una percha. Imagen conceptual de la Colección 002.",
+    bagAlt:
+      "Bolso utilitario de patchwork en índigo y gris, con cierre y correa. Imagen conceptual de la Colección 002.",
   },
   story: {
     index: "La marca",
@@ -187,11 +193,17 @@ const en: typeof es = {
   },
   next: {
     index: "Collection 002",
-    number: "002",
-    status: "Coming soon",
-    line1: "SENA",
-    line2: "workwear.",
-    body: "The next collection starts from SENA work uniforms. Another cloth, the same idea: a garment that already existed, and does not yet have its new form.",
+    name: "Reimagined Workwear",
+    status: "Coming soon — in development",
+    headline: "From work into another life.",
+    body: "We are exploring how work uniforms and protective garments can become new fashion pieces and accessories. The proposal is still in discussion and design.",
+    caption: "Conceptual image. The design may change.",
+    trousers: "Utility trousers",
+    bag: "Utility bag",
+    trousersAlt:
+      "Conceptual utility trousers in indigo and grey patchwork, hanging on a hanger for Collection 002.",
+    bagAlt:
+      "Conceptual utility bag in indigo and grey patchwork, with a zip and a wrist strap, for Collection 002.",
   },
   story: {
     index: "The house",

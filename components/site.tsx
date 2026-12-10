@@ -7,7 +7,8 @@ import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
 import { Marquee } from "@/components/marquee"
 import { Collection } from "@/components/collection"
-import { Curtain } from "@/components/curtain"
+import { Seam } from "@/components/seam"
+import { NextCollection } from "@/components/next-collection"
 import { Story } from "@/components/story"
 import { Process } from "@/components/process"
 import { Footer } from "@/components/footer"
@@ -36,7 +37,8 @@ function Storefront({ products }: { products: Product[] }) {
         <Hero />
         <Marquee />
         <Collection products={products} onSelect={setSelected} />
-        <Curtain />
+        <Seam />
+        <NextCollection />
         <Story />
         <Process />
       </main>

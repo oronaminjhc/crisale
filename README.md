@@ -1,6 +1,6 @@
 # Crisalé
 
-Sitio de la marca de moda circular Crisalé, en Bogotá. La Colección 001 presenta cuatro piezas de denim —chaqueta, bolso, billetera y tarjetero— con preventa por WhatsApp. La chaqueta y el bolso aceptan preventa. La billetera y el tarjetero están en próximamente. No hay cuenta ni pago en línea.
+Sitio de la marca de moda circular Crisalé, en Bogotá. La Colección 001 presenta cuatro piezas de denim —chaqueta, bolso, billetera y tarjetero— con preventa por WhatsApp. La chaqueta y el bolso aceptan preventa. La billetera y el tarjetero están en próximamente. La Colección 002, Reimagined Workwear, está en desarrollo: muestra un pantalón y un bolso utilitarios como imágenes conceptuales, sin precio ni preventa. No hay cuenta ni pago en línea.
 
 El idioma inicial es español de Colombia. Un control con el ícono de globo, en la navegación, alterna entre español e inglés.
 
@@ -55,6 +55,7 @@ Créditos de las referencias:
 - Costura, taller y pliegues de denim: Pexels
 - Pila de jeans y perchas del proceso: Unsplash
 - Chaqueta, bolso, billetera y tarjetero: fotografías de producto de Crisalé
+- Pantalón y bolso de la Colección 002: imágenes conceptuales de Crisalé. El diseño puede cambiar.
 
 ## Moneda
 
