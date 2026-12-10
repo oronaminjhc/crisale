@@ -62,12 +62,11 @@ export function Header() {
         </nav>
 
         <a href="#inicio" className="absolute left-1/2 z-10 -translate-x-1/2">
-          <Logo priority className="h-9 w-auto sm:h-11 lg:h-14" />
+          <Logo priority className="h-9 w-auto lg:h-12" />
         </a>
 
-        <div className="flex items-center gap-1 sm:gap-3 lg:gap-6">
-          <SocialLinks className="hidden sm:flex lg:hidden" />
-          <nav aria-label={t.nav.preorder} className="hidden items-center gap-5 lg:flex">
+        <div className="flex items-center gap-6">
+          <nav aria-label={t.nav.preorder} className="hidden items-center gap-7 lg:flex">
             <SocialLinks />
             {rightLinks.map((link) => (
               <a key={link.key} href={link.href} className="nav-link">
@@ -104,7 +103,7 @@ export function Header() {
             <a href="#coleccion" className="menu-link" onClick={close}>
               {t.nav.preorder}
             </a>
-            <SocialLinks className="mt-10" buttonClassName="emoji-btn text-[1.65rem]" />
+            <SocialLinks className="flex flex-col items-start" linkClassName="menu-link" />
           </nav>
           <p className="absolute bottom-8 left-5 text-[11px] uppercase tracking-[0.2em] text-ink/70">
             {siteConfig.location}

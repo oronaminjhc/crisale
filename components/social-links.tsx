@@ -5,36 +5,32 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp"
 import { useLanguage } from "@/components/language"
 
 export function SocialLinks({
-  className = "",
-  buttonClassName = "emoji-btn",
+  className = "flex items-center gap-7",
+  linkClassName = "nav-link",
 }: {
   className?: string
-  buttonClassName?: string
+  linkClassName?: string
 }) {
   const { t } = useLanguage()
   const whatsapp = buildWhatsAppUrl(t.whatsapp.general)
 
   return (
-    <div className={`flex items-center gap-1 ${className}`}>
+    <div className={className}>
       <a
         href={siteConfig.instagramUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={t.nav.instagram}
-        title={t.nav.instagram}
-        className={buttonClassName}
+        className={linkClassName}
       >
-        <span aria-hidden="true">📸</span>
+        {t.nav.instagram}
       </a>
       <a
         href={whatsapp}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={t.whatsapp.label}
-        title={t.whatsapp.label}
-        className={buttonClassName}
+        className={linkClassName}
       >
-        <span aria-hidden="true">💬</span>
+        WhatsApp
       </a>
     </div>
   )

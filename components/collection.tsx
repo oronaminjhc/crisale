@@ -31,7 +31,7 @@ export function Collection({
           const label = canOrder ? t.collection.preorder : t.collection.interest
 
           return (
-            <article key={product.id} className={`reveal md:col-span-1 ${product.frameClass}`}>
+            <article key={product.id} className={`reveal ${product.frameClass}`}>
               <Frame
                 src={product.image}
                 alt={product.imageAlt[locale]}

@@ -26,7 +26,7 @@ const es = {
   },
   collection: {
     index: "Colección 001",
-    title: "Cuatro piezas.",
+    title: "Tres piezas.",
     lede: "El mismo denim, otra forma.",
     preorder: "Preordenar",
     interest: "Me interesa",
@@ -158,7 +158,7 @@ const en: typeof es = {
   },
   collection: {
     index: "Collection 001",
-    title: "Four pieces.",
+    title: "Three pieces.",
     lede: "The same denim, another form.",
     preorder: "Pre-order",
     interest: "Register interest",

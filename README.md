@@ -1,6 +1,6 @@
 # Crisalé
 
-Sitio de la marca de moda circular Crisalé, en Bogotá. La Colección 001 presenta cuatro piezas de denim —chaqueta, bolso, billetera y tarjetero— con preventa por WhatsApp. No hay cuenta ni pago en línea.
+Sitio de la marca de moda circular Crisalé, en Bogotá. La Colección 001 presenta tres piezas de denim —chaqueta, bolso y billetera— con preventa por WhatsApp. No hay cuenta ni pago en línea.
 
 El idioma inicial es español de Colombia. Un control con el ícono de globo, en la navegación, alterna entre español e inglés.
 
@@ -20,7 +20,7 @@ npm start
 
 ## Contacto
 
-Instagram y WhatsApp son botones con emoji (cámara y conversación) en la navegación, el menú, el pie y la esquina inferior. Abren las cuentas oficiales:
+Instagram y WhatsApp aparecen como texto en la navegación, el menú y el pie. Abren las cuentas oficiales:
 
 - Instagram: https://www.instagram.com/crisale_official/
 - WhatsApp: https://wa.me/573107732464

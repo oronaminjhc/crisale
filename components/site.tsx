@@ -10,7 +10,6 @@ import { Story } from "@/components/story"
 import { Process } from "@/components/process"
 import { Footer } from "@/components/footer"
 import { PreorderDialog } from "@/components/preorder-dialog"
-import { WhatsAppButton } from "@/components/whatsapp-button"
 
 export function Site({ products }: { products: Product[] }) {
   return (
@@ -38,7 +37,6 @@ function Storefront({ products }: { products: Product[] }) {
         <Process />
       </main>
       <Footer />
-      <WhatsAppButton />
       <PreorderDialog product={selected} onClose={close} />
     </>
   )

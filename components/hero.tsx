@@ -60,7 +60,7 @@ export function Hero() {
             {t.hero.cta}
           </a>
         </div>
-        <div className="absolute inset-x-0 bottom-0 z-10 p-5 pb-24 text-ivory md:p-8 md:pb-24 lg:hidden">
+        <div className="absolute inset-x-0 bottom-0 z-10 p-5 pb-7 text-ivory md:p-8 lg:hidden">
           <p className="text-[11px] uppercase tracking-[0.22em]">{t.hero.index}</p>
           <h1 className="mt-4 font-serif text-[clamp(2.75rem,12vw,5rem)] leading-[0.86] tracking-[-0.035em]">
             <span className="block">{t.hero.line1}</span>

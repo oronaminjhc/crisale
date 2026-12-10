@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: "Crisalé — La moda no termina. Se transforma.",
   description:
-    "Crisalé es una marca de moda circular en Bogotá. Colección 001: chaqueta, bolso, billetera y tarjetero de denim, en preventa.",
+    "Crisalé es una marca de moda circular en Bogotá. Colección 001: chaqueta, bolso y billetera de denim, en preventa.",
   openGraph: {
     title: "Crisalé",
     description: "La moda no termina. Se transforma. Colección 001, Bogotá.",

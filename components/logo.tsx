@@ -12,8 +12,8 @@ export function Logo({
     <Image
       src="/brand/logo.png"
       alt={siteConfig.name}
-      width={943}
-      height={447}
+      width={940}
+      height={436}
       priority={priority}
       className={className}
     />
