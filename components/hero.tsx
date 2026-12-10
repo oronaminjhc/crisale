@@ -29,16 +29,6 @@ export function Hero() {
         duration: 1.25,
         ease: "power3.inOut",
       })
-      gsap.to(el.querySelector("[data-hero-photo] img"), {
-        yPercent: 7,
-        ease: "none",
-        scrollTrigger: {
-          trigger: el,
-          start: "top top",
-          end: "bottom top",
-          scrub: true,
-        },
-      })
     })
 
     return () => mm.revert()
@@ -48,20 +38,20 @@ export function Hero() {
     <section
       id="inicio"
       ref={root}
-      className="relative h-[calc(100svh-4.5rem)] min-h-[560px] overflow-hidden bg-ink"
+      className="bg-ivory lg:relative lg:h-[calc(100svh-4.5rem)] lg:min-h-[640px] lg:overflow-hidden"
     >
-      <div data-hero-photo className="absolute inset-0">
+      <div data-hero-photo className="relative aspect-[3/4] sm:aspect-[4/5] lg:absolute lg:inset-0 lg:aspect-auto">
         <Image
           src="/images/hero-campaign.jpg"
           alt={t.hero.alt}
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[center_8%]"
+          className="object-cover object-[22%_center] lg:object-center"
         />
       </div>
 
-      <div className="absolute inset-x-0 bottom-0 z-10 flex flex-col justify-end px-5 pb-8 text-ink md:px-8 md:pb-12 lg:inset-x-auto lg:bottom-6 lg:right-0 lg:w-[34vw] lg:px-[3.2vw] lg:pb-8">
+      <div className="relative z-10 px-5 py-10 text-ink md:px-8 lg:absolute lg:bottom-8 lg:right-0 lg:w-[34vw] lg:bg-transparent lg:px-[3.2vw] lg:py-0">
         <p className="text-[11px] uppercase tracking-[0.22em]">{t.hero.index}</p>
         <h1 className="mt-4 max-w-[11ch] font-serif text-[clamp(3.15rem,4.35vw,5.35rem)] leading-[0.84] tracking-[-0.05em]">
           {lines.map((line, index) => (
